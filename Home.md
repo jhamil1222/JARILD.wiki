@@ -1,0 +1,1 @@
+bienvenido a la wiki de JARILD esta wiki esta escrita para orientar como funciona la libreria y que especificaciones tiene 
