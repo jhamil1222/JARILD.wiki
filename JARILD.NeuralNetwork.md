@@ -5,8 +5,8 @@ En un sentido se usa `red.UPentre` para obtener los pesos y umbrales despues de 
 Para poder entrenar la red se usa `red.Neurona(activacion,x,y, topologia, lr,itera);`
 * activacion parametro en el que se agrupa las diferentes activaciones que tendra cada capa definida
 * x entradas de la nerona que tiene que ser sio si una matris de doubles
-* y salida con la que se entrena la red
-*topologia parametro que se usa para definir la red siendo que cada columna es el numero de neruonas que biene por capa y el numero de columnas el numero de capas que hay en la red por ello activacion esta definido por topologia ya que por capa se evalua la activacion, una advertencia que quiero dar es que la ultima capa esta dada por el numero de columnas de y siendo que no dara el train si es lo contrio a lo ya definido.
+* y salida con la que se entrena la red.
+* topologia parametro que se usa para definir la red siendo que cada columna es el numero de neruonas que biene por capa y el numero de columnas el numero de capas que hay en la red por ello activacion esta definido por topologia ya que por capa se evalua la activacion, una advertencia que quiero dar es que la ultima capa esta dada por el numero de columnas de y siendo que no dara el train si es lo contrio a lo ya definido.
  *lr o learning rate es el numero constante que define el espacio de saltos que tendra la neurona
  *itera un parametro que nos permite definir los ciclos de entrenamiento de la neurona
 `red.run(entrada para evaluar con lo entrenado) `esta parte de codigo se usa para evaluar las difrentes entradas con los pesos ya entrenados 
