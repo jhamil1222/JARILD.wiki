@@ -1,0 +1,1 @@
+se tiene entendido que solo se trabajara con doubles desde ahora, por que doubles y no float o long bueno en respuesta a esa pregunta tengo que los doubles son mucho mas faciles de manipular ademas de una buena mejora con las operaciones de numeros decimales 
